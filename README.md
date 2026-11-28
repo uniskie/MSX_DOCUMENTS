@@ -3,6 +3,8 @@ Various information on MSX
 
 MSX関連の色んなメモを置く場所です
 
+<https://github.com/uniskie/MSX_DOCUMENTS>
+
 - - - -
 ## ゲームメモ
 
@@ -15,6 +17,12 @@ MSX関連の色んなメモを置く場所です
 [GETIFF.asm](GETIFF.asm)  
 [GETIFF_ENG.asm](GETIFF_ENG.asm)  
 ... Z80の割り込みフラグ取得バグ対策
+
+- - - -
+## MSX-DOS 関連
+
+[DOS1_function_In_DOS2.md](DOS1_function_In_DOS2.md)  
+... DOS1向けのプログラムで既存ファイルと同名で新規ファイル作成を行っているプログラムがDOS2で失敗する問題。
 
 - - - -
 ## 画面表示テクニック
@@ -52,7 +60,7 @@ PowerShell 5.1（Windows10）での動作を確認しています。
 - - - -
 ## 音楽：MuSICA 関連
 
-(※ https://github.com/uniskie/msx_music_data/tree/master/doc/  へ移動しました。)
+(※ <https://github.com/uniskie/msx_music_data/tree/master/doc/>  へ移動しました。)
 
 [MuSICA_Driver_Data_Manual.md](https://github.com/uniskie/msx_music_data/tree/master/doc/MuSICA_Driver_Data_Manual.md)  
 ... ASCIIの音源ドライバ「MuSICA」のデータ仕様書 書き起こし
@@ -66,7 +74,7 @@ PowerShell 5.1（Windows10）での動作を確認しています。
 - - - -
 # 音楽：MSX-MUSIC / FMPAC / FM BIOS (OPLDRV) 関連
 
-(※ https://github.com/uniskie/msx_music_data/tree/master/doc/  へ移動しました。)
+(※ <https://github.com/uniskie/msx_music_data/tree/master/doc/>  へ移動しました。)
 
 [FMBIOS_MUSIC_DATA.MD](https://github.com/uniskie/msx_music_data/tree/master/doc/FMBIOS_MUSIC_DATA.MD)  
 ... FMBIOS用音楽データのメモ
@@ -77,13 +85,13 @@ PowerShell 5.1（Windows10）での動作を確認しています。
 [RTYPE_memo.md](https://github.com/uniskie/msx_music_data/tree/master/doc/RTYPE_memo.md)  
 ... RTYPE OPLDRV (FMBIOS) BGMデータメモ
 
-https://github.com/uniskie/MSX_MISC_TOOLS/tree/main/OPLDRV_BGM_EXTRACT  
+<https://github.com/uniskie/MSX_MISC_TOOLS/tree/main/OPLDRV_BGM_EXTRACT>  
 ... FMPAC / RTYPE のカートリッジからOPLDRV用BGMデータを取り出すサンプルツール
 
 - - - -
 # 音楽：MGSDRV 関連
 
-(※ https://github.com/uniskie/msx_music_data/tree/master/doc/  へ移動しました。)
+(※ <https://github.com/uniskie/msx_music_data/tree/master/doc/>  へ移動しました。)
 
 [MGSDRV_MEMO.md](https://github.com/uniskie/msx_music_data/tree/master/doc/MGSDRV_MEMO.md)  
 ... MGSDRVメモ ... F-Numberらしきものなど
@@ -91,7 +99,7 @@ https://github.com/uniskie/MSX_MISC_TOOLS/tree/main/OPLDRV_BGM_EXTRACT
 - - - -
 # 音楽：その他
 
-(※基本的に最新は https://github.com/uniskie/msx_music_data/tree/master/doc/ )
+(※基本的に最新は <https://github.com/uniskie/msx_music_data/tree/master/doc/> )
 
 [tempo_list.md](https://github.com/uniskie/msx_music_data/tree/master/doc/tempo_list.md)  
 ... 4分音符のフレーム数指定でのテンポと各音長のフレーム数リスト
