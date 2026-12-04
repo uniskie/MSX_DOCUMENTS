@@ -6,10 +6,22 @@ MSX関連の色んなメモを置く場所です
 <https://github.com/uniskie/MSX_DOCUMENTS>
 
 - - - -
+## MAmidiMEmoNEMO 利用ガイド
+
+[MAmidiMEmo no NEMO](MAmidiMEmoNEMO/readMe.md)  
+... MAmidiMEmo用 VSIFドングルの作成、テスト、使い方、openMSXとの連携など
+
+- - - -
 ## ゲームメモ
 
-[GAME_USING_SCREEN8.txt](GAME_USING_SCREEN8.txt)  
-... SCREEN8を使用した市販ゲームのリスト
+[GAME USING SCREEN8](GAME_USING_SCREEN8.md)  
+... SCREEN8や自然画モードを使用した市販ゲームのリスト
+
+- - - -
+## MSX・FAN 付録ディスク のゲームまとめ
+
+[MSX-FAN DISK memo](MSX-FAN-DISK-memo.md)  
+... 付録ディスクに収録された「すぺしゃる」「オールディーズ」などの一覧
 
 - - - -
 ## Z80 関連
@@ -21,13 +33,13 @@ MSX関連の色んなメモを置く場所です
 - - - -
 ## MSX-DOS 関連
 
-[DOS1_function_In_DOS2.md](DOS1_function_In_DOS2.md)  
+[DOS1 function In DOS2](DOS1_function_In_DOS2.md)  
 ... DOS1向けのプログラムで既存ファイルと同名で新規ファイル作成を行っているプログラムがDOS2で失敗する問題。
 
 - - - -
 ## 画面表示テクニック
 
-[Double_buffer_display_technique.md](Double_buffer_display_technique.md)  
+[Double buffer display technique](Double_buffer_display_technique.md)  
 ... MSX：ダブルバッファリング手法メモ
     (画面の乱れを抑制するためのテクニック)
 
@@ -45,7 +57,7 @@ MSX関連の色んなメモを置く場所です
 
 ## tniASM v0.45 manual 日本語版（自動翻訳ベース）
 
-[tniasm_JP.md](tniasm_JP.md)
+[tniasm v0.45 manual JP](tniasm_JP.md)
 
 ## テクハンWiki & Data-Pack wiki ローカル保存スクリプト
 
